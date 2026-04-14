@@ -1,0 +1,117 @@
+import React from "react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Phone, Mail, Laptop, ShieldCheck, Users } from "lucide-react";
+import { motion } from "framer-motion";
+
+export default function NSTechSupportWebsite() {
+  return (
+    <div className="min-h-screen bg-gray-50 text-gray-800">
+      {/* Header */}
+      <header className="bg-blue-600 text-white p-6 shadow-md">
+        <div className="max-w-6xl mx-auto flex justify-between items-center">
+          <h1 className="text-2xl font-bold">NS TECH PVT. LTD</h1>
+          <nav className="space-x-6">
+            <a href="#services" className="hover:underline">Services</a>
+            <a href="#about" className="hover:underline">About</a>
+            <a href="#contact" className="hover:underline">Contact</a>
+          </nav>
+        </div>
+      </header>
+
+      {/* Hero Section */}
+      <section className="bg-gradient-to-r from-blue-500 to-indigo-600 text-white py-20">
+        <div className="max-w-6xl mx-auto text-center">
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            className="text-4xl font-bold mb-4"
+          >
+            Reliable Customer Tech Support Solutions
+          </motion.h2>
+          <p className="text-lg mb-6">
+            Fast, secure, and professional technical assistance for homes & businesses.
+          </p>
+          <Button className="bg-white text-blue-600 font-semibold px-6 py-2 rounded-2xl">
+            Get Support Now
+          </Button>
+        </div>
+      </section>
+
+      {/* Services */}
+      <section id="services" className="py-16">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center mb-10">Our Services</h2>
+          <div className="grid md:grid-cols-3 gap-6">
+
+            <Card className="rounded-2xl shadow-lg">
+              <CardContent className="p-6 text-center">
+                <Laptop className="mx-auto mb-4" size={40} />
+                <h3 className="font-semibold text-lg">Computer Support</h3>
+                <p>Hardware & software troubleshooting services.</p>
+              </CardContent>
+            </Card>
+
+            <Card className="rounded-2xl shadow-lg">
+              <CardContent className="p-6 text-center">
+                <ShieldCheck className="mx-auto mb-4" size={40} />
+                <h3 className="font-semibold text-lg">Security Solutions</h3>
+                <p>Virus removal & cybersecurity protection.</p>
+              </CardContent>
+            </Card>
+
+            <Card className="rounded-2xl shadow-lg">
+              <CardContent className="p-6 text-center">
+                <Users className="mx-auto mb-4" size={40} />
+                <h3 className="font-semibold text-lg">Customer Assistance</h3>
+                <p>24/7 remote & onsite technical support services.</p>
+              </CardContent>
+            </Card>
+
+          </div>
+        </div>
+      </section>
+
+      {/* About */}
+      <section id="about" className="bg-gray-100 py-16">
+        <div className="max-w-4xl mx-auto text-center px-4">
+          <h2 className="text-3xl font-bold mb-4">About NS TECH PVT. LTD</h2>
+          <p>
+            NS TECH PVT. LTD provides professional IT support services including troubleshooting,
+            maintenance, cybersecurity solutions, and remote technical assistance. Our mission is
+            to deliver reliable and fast solutions that keep your systems running smoothly.
+          </p>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" className="py-16">
+        <div className="max-w-4xl mx-auto text-center px-4">
+          <h2 className="text-3xl font-bold mb-6">Contact Us</h2>
+
+          <div className="space-y-4">
+            <div className="flex justify-center items-center gap-2">
+              <Phone />
+              <span>+91 XXXXX XXXXX</span>
+            </div>
+
+            <div className="flex justify-center items-center gap-2">
+              <Mail />
+              <span>support@nstechpvtltd.com</span>
+            </div>
+          </div>
+
+          <Button className="mt-6 px-6 py-2 rounded-2xl">
+            Request Support
+          </Button>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-blue-600 text-white text-center p-4">
+        © {new Date().getFullYear()} NS TECH PVT. LTD — All rights reserved.
+      </footer>
+    </div>
+  );
+}
